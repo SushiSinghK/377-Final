@@ -1,0 +1,123 @@
+[
+  {
+    "id": "36610964",
+    "street": "4109 The Alameda",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21218",
+    "price": 285000,
+    "beds": 4,
+    "baths": 2,
+    "area": 1920,
+    "built": 1954,
+    "lat": 39.34082,
+    "lng": -76.59974,
+    "type": "Townhouse",
+    "photos": [
+      "https://photos.zillowstatic.com/fp/ee884e0351d42d9b2f02dedb16bc5787-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/edeb3f00f09ee64a64370f0076bfabc5-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/da61f08102ee6831a93f109772e2f524-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/76927e1a9a92babd34f6ce58e827ce3b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/a73b0aa2133645b65ea3ade58c32d4b8-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/8f1a662163fc2a3784751e156d9183ee-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d04dfd9e3941a011f2189bd8354f4f34-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/bfaf9760abc0ffd2b394d06d2b7f692d-p_e.jpg"
+    ],
+    "value": 284000,
+    "rent": 1772,
+    "taxAnnual": 4267,
+    "history": [
+      {
+        "year": 2026,
+        "paid": 4266.88
+      },
+      {
+        "year": 2025,
+        "paid": 4012
+      },
+      {
+        "year": 2024,
+        "paid": 3757.12
+      },
+      {
+        "year": 2023,
+        "paid": 3722.5
+      },
+      {
+        "year": 2022,
+        "paid": 3687.9
+      },
+      {
+        "year": 2021,
+        "paid": 3653.28
+      }
+    ],
+    "broker": "Keller Williams Gateway LLC",
+    "asOf": "2026-11-25",
+    "status": "FOR_SALE"
+  },
+  {
+    "id": "36560446",
+    "street": "141 S Bouldin St",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21224",
+    "price": 295000,
+    "beds": 2,
+    "baths": 2,
+    "area": 1867,
+    "built": null,
+    "lat": 39.29041,
+    "lng": -76.57077,
+    "type": "Townhouse",
+    "photos": [
+      "https://photos.zillowstatic.com/fp/c536fb213ae641e0fe1de53b78d53f23-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/f803ddff8550b25b8b14f7ae6501aba8-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/c5d1b97cd26e20ddb74c085e6fd7f77e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/e285cf8930dda4d3250abccd4d7e458e-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/5b8450a154719d6fbe64a6ab880f18b5-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/6b006644e9cd47d926e189fc4ab498a9-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/d095f970bcf981d246a9aaccf042fb2b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/605c6cf9ff66e3c9615e03ff68455ef8-p_e.jpg"
+    ],
+    "value": 296400,
+    "rent": 2207,
+    "taxAnnual": null,
+    "history": [],
+    "broker": "Berkshire Hathaway HomeServices PenFed Realty",
+    "asOf": "2026-11-25",
+    "status": "FOR_SALE"
+  },
+  {
+    "id": "36631808",
+    "street": "38 Upmanor Rd",
+    "city": "Baltimore",
+    "state": "MD",
+    "zip": "21229",
+    "price": 207500,
+    "beds": 3,
+    "baths": 3,
+    "area": 1424,
+    "built": null,
+    "lat": 39.2869,
+    "lng": -76.69012,
+    "type": "Townhouse",
+    "photos": [
+      "https://photos.zillowstatic.com/fp/de857a64362134db7e8f3c0973ca5857-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/26634570e9b64d2f595f62bcc609d42d-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/de9188047293688fb682a61d9366941b-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/ebe0b3b4783f642a9171544b7974d303-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/74f6bfcd7846b5dfba142534e55bbf60-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/2866d18937d47f71d6b183ae0d7daf75-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/3159b6f36decf8b4f54cc6ffc1dce72f-p_e.jpg",
+      "https://photos.zillowstatic.com/fp/a862c585324c08630512e44234ae2b86-p_e.jpg"
+    ],
+    "value": 206900,
+    "rent": 2011,
+    "taxAnnual": null,
+    "history": [],
+    "broker": "RE/MAX Distinctive Real Estate, Inc.",
+    "asOf": "2026-11-25",
+    "status": "FOR_SALE"
+  }
+]

@@ -6,3 +6,10 @@ node_modules/
 .data/
 .DS_Store
 *.log
+public/build/
+public/about.html
+public/analyze.html
+public/help.html
+public/saved.html
+test-results/
+playwright-report/
