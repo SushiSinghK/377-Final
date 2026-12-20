@@ -1,7 +1,9 @@
 import { useState, useEffect, useRef } from 'react';
 import { ArrowLeft, ExternalLink, RefreshCw, Bookmark, MapPin, ChevronDown } from 'lucide-react';
-import Chart from 'chart.js/auto';
+import { Chart, BarController, BarElement, CategoryScale, LinearScale, Tooltip } from 'chart.js';
 import { Photo, Facts, Strategies, money, pct, date, location, api } from './shared';
+
+Chart.register(BarController, BarElement, CategoryScale, LinearScale, Tooltip);
 
 const labels = {
   price: 'Purchase price',
@@ -43,9 +45,10 @@ function graph(strategy, r, inputs) {
 }
 function Breakdown({ strategy, r, inputs }) {
   const ref = useRef(null);
+  const chart = useRef(null);
   const [title, labels, values] = graph(strategy, r, inputs);
   useEffect(() => {
-    const chart = new Chart(ref.current, {
+    chart.current = new Chart(ref.current, {
       type: 'bar',
       data: {
         labels,
@@ -78,8 +81,20 @@ function Breakdown({ strategy, r, inputs }) {
         },
       },
     });
-    return () => chart.destroy();
-  }, [strategy, r, inputs]);
+    return () => {
+      chart.current.destroy();
+      chart.current = null;
+    };
+  }, []);
+  useEffect(() => {
+    if (!chart.current) return;
+    chart.current.data.labels = labels;
+    chart.current.data.datasets[0].data = values;
+    chart.current.data.datasets[0].backgroundColor = values.map((v, i) =>
+      v < 0 ? '#fb958d' : ['#55e4af', '#719fec', '#9f95dc', '#50bcac'][i]
+    );
+    chart.current.update('none');
+  }, [labels, values]);
   return (
     <section className="panel section">
       <h2>{title}</h2>

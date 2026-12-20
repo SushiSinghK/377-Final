@@ -2,7 +2,7 @@
 
 **INST 377 Final Project · Aayushman Singh**
 
-[Open DealScope on Vercel](https://dealscope-377-final.vercel.app) · [Developer manual](#developer-manual) · [Setup and deployment](docs/setup.md) · [Calculation guide](docs/calculations.md) · [GitHub repository](https://github.com/SushiSinghK/377-Final)
+[Open DealScope on Vercel](https://dealscope-377-final.vercel.app) · [Developer manual](#developer-manual) · [Calculation guide](docs/calculations.md) · [GitHub repository](https://github.com/SushiSinghK/377-Final)
 
 DealScope helps buyers, brokers and real estate investors compare residential properties. A listing tells you what the seller is asking. DealScope lets you change the price, repair budget, rent and financing to see how a deal would work.
 
@@ -40,7 +40,7 @@ npm start
 
 Open [localhost on port 3000](http://localhost:3000). In an existing checkout with a configured `.env`, skip the copy step. `npm run dev` rebuilds and restarts after source edits. `npm run build` generates the four other page shells and browser bundle under `public/`. Edit `src/` and `public/index.html`, since the build replaces generated files.
 
-The app starts without credentials using the dated snapshot and local files in `.data/`. Live search requires `ZILLAPI_KEY`. For persistent Supabase storage, run [the database migration](docs/schema.sql) and set `SUPABASE_URL` and `SUPABASE_KEY` to the project URL and publishable key. Restart after editing the environment. The [setup guide](docs/setup.md) includes the Vercel procedure and troubleshooting.
+The app starts without credentials using the dated snapshot and local files in `.data/`. Live search requires `ZILLAPI_KEY`. For persistent Supabase storage, run [the database migration](docs/schema.sql) and set `SUPABASE_URL` and `SUPABASE_KEY` to the project URL and publishable key. Restart after editing the environment.
 
 ### Architecture
 
@@ -81,4 +81,4 @@ All POST requests use `application/json`. Deal requests must retain the `dealsco
 - A provider can omit photos, rent, year built or taxes. The input form starts missing rent at zero and alerts the user. A refresh changes listing facts while leaving scenario inputs intact. Add data freshness indicators per field and a choice to use updated estimates.
 - The session cookie expires after 180 days. Switching devices or losing the cookie loses access. One scenario per home is retained. Add account recovery, multiple versions per home and a retention policy for abandoned sessions.
 - The cache and live rate limit are per server process. Add shared limits before scaling traffic. Vercel requires Supabase to save. Local files are for single-process development.
-- Later testing should include Safari, Firefox, Edge and physical phones. See [the verification checklist](docs/setup.md#verify-the-deployment) before sharing a deployment.
+- Later testing should include Safari, Firefox, Edge and physical phones.

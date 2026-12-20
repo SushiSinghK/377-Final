@@ -157,7 +157,6 @@ function App() {
   const id = params.get('id');
   useEffect(() => {
     if (info) return;
-    // Refresh the shortlist on browser-back after an analysis was saved.
     const restore = (event) => {
       if (event.persisted)
         api('deals')
@@ -212,7 +211,6 @@ function App() {
     const url = new URL('/analyze.html', window.location.origin);
     url.searchParams.set('id', deal.home.id);
     if (mode && mode !== 'All strategies') url.searchParams.set('strategy', mode);
-    // Carry only the selected listing across pages. Saved snapshots still come from Express.
     sessionStorage.setItem(
       'dealscope-selection',
       JSON.stringify({ home: deal.home, inputs: deal.inputs, results: deal.results })

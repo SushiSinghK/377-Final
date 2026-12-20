@@ -1,4 +1,3 @@
-// A temporary, random session exercises the real Express -> Supabase path.
 const assert = require('node:assert/strict');
 const { once } = require('node:events');
 const { createApp } = require('../index');

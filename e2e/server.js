@@ -1,4 +1,3 @@
-// Isolate browser tests from real API credits and user data.
 const { createApp } = require('../index');
 const { createStore } = require('../lib/store');
 const { mkdtempSync, rmSync } = require('node:fs');
