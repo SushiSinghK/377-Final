@@ -26,6 +26,10 @@ The cookie is scoped to the browser and hostname. Local and deployed sites have 
 
 ## Vercel
 
+The [production app](https://dealscope-377-final.vercel.app) was deployed through the Vercel CLI. For an update, run `npm ci`, `npm test`, `npm run test:ui` and `npm run build` before deploying from the repository root. In an authenticated CLI, link the checkout with `vercel link --project dealscope-377-final` if it is not already linked. Confirm the target team, then run `vercel deploy --prod`. The production variables are already set in Vercel. A GitHub push alone does not update this CLI deployment unless a Git integration has been connected separately.
+
+### Fresh deployment from GitHub
+
 1. Import [SushiSinghK/377-Final](https://github.com/SushiSinghK/377-Final) from [Vercel’s new project screen](https://vercel.com/new). Choose the repository root and production branch `main`.
 2. Use the [Express framework preset](https://vercel.com/docs/frameworks/backend/express). Keep the output directory at its framework default. The project runs `npm run build` to compile the React bundle and styles. Vercel serves `public/` and invokes the root Express app for the API.
 3. Add the three provider variables above to the production environment. Keep the Zillapi key sensitive. Never paste provider credentials into the repository or prefix them for browser exposure.

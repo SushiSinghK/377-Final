@@ -1,7 +1,8 @@
 # DealScope
 
 **INST 377 Final Project · Aayushman Singh**
-[Developer manual](#developer-manual) · [Setup and deployment](docs/setup.md) · [Calculation guide](docs/calculations.md) · [GitHub repository](https://github.com/SushiSinghK/377-Final)
+
+[Open DealScope on Vercel](https://dealscope-377-final.vercel.app) · [Developer manual](#developer-manual) · [Setup and deployment](docs/setup.md) · [Calculation guide](docs/calculations.md) · [GitHub repository](https://github.com/SushiSinghK/377-Final)
 
 DealScope helps buyers, brokers and real estate investors compare residential properties. A listing tells you what the seller is asking. DealScope lets you change the price, repair budget, rent and financing to see how a deal would work.
 
